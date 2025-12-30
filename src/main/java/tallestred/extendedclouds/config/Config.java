@@ -24,7 +24,7 @@ public class Config {
         public final ModConfigSpec.BooleanValue extendFrustum;
 
         public CommonConfig(ModConfigSpec.Builder builder) {
-            this.cloudDistanceMultiplier = builder.defineInRange("Cloud distance multiplier", 4.0, 0.0, Float.MAX_VALUE);
+            this.cloudDistanceMultiplier = builder.defineInRange("Cloud distance multiplier", 4.0, 0.1, Float.MAX_VALUE);
             this.extendFrustum = builder.define("Extend frustum", true);
         }
     }

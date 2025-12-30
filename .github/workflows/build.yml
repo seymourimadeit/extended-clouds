@@ -29,10 +29,10 @@ jobs:
         uses: Kir-Antipov/mc-publish@v3.3.0
         with:
           version: ${{ steps.version.outputs.value }}
-          curseforge-id: 421179
+          curseforge-id: 1416828
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GIT_TOKEN }}
-          modrinth-id: jRRBLkzK
+          modrinth-id: hajUDHh3
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           files-primary: build/libs/!(*source*|*dev*|*javadoc*|*slim*).jar
           version-type: release

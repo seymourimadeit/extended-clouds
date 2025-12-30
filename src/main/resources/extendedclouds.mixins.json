@@ -2,7 +2,7 @@
   "required": true,
   "package": "tallestred.extendedclouds.mixins",
   "compatibilityLevel": "JAVA_21",
-  "refmap": "tallestred.refmap.json",
+  "refmap": "extendedclouds.refmap.json",
   "mixins": [
   ],
   "client":[

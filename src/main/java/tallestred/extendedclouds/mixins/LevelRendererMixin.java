@@ -75,8 +75,8 @@ public abstract class LevelRendererMixin {
     private int cloudMeshTargetZ = 0;
 
     /**
-     * @author
-     * @reason
+     * @author notequalalpha/tallestred
+     * @reason to render clouds on another thread
      */
     @Overwrite
     public void renderClouds(PoseStack poseStack, Matrix4f frustumMatrix, Matrix4f projectionMatrix, float partialTick, double camX, double camY, double camZ) {
