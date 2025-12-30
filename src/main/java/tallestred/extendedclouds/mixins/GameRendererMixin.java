@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import tallestred.extendedclouds.config.Config;
+import tallestred.extendedclouds.Config;
 
 @Mixin(GameRenderer.class)
 public abstract class GameRendererMixin {
