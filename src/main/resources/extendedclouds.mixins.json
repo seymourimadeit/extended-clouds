@@ -1,11 +1,13 @@
 {
   "required": true,
-  "package": "com.example.examplemod.mixins",
+  "package": "tallestred.extendedclouds.mixins",
   "compatibilityLevel": "JAVA_21",
-  "refmap": "examplemod.refmap.json",
+  "refmap": "tallestred.refmap.json",
   "mixins": [
   ],
   "client":[
+    "LevelRendererMixin",
+    "GameRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
